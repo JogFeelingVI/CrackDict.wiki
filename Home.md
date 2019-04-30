@@ -24,3 +24,7 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 ### 
 ↪ python3 ~/Downloads/GitHub/CrackDict/CusList.py -c1 1 -c2 3456789 -l 12ddddddddd
 解析 -c1 1 +86 手机第一位数字都是 1，第二位数字 3-9，第三位数字为0-9 所以是d 后面八位等同，其中前四位为区域码，后面四位为随机数字
+↪ python3 ~/Downloads/GitHub/CrackDict/CusList.py -c1 1 -c2 3456789 -c3 8721, -l 12d3dddd
+指定中间区域码为 8721 然后生成号码
+Restore.Point....: 700000/700000 (100.00%)
+Candidates.#2....: 19587215353 -> 19987219992
