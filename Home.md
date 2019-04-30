@@ -8,7 +8,7 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 
 **2.软件如何运行**
 ### 
-软件时Python程序,启动代码为python3 ./cuslist.py
+软件时Python程序,启动代码为    python3 ./cuslist.py
 
 **3.软件有哪些内建列表**
 ### 
