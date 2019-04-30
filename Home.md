@@ -3,6 +3,7 @@ Welcome to the CrackDict wiki!
 **1.什么是 CrackDict**
 ### 
 CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
+@lifelse -> 不会开枪的特工 lifelse$outlook^com -_*||
 
 **2.软件如何运行**
 ### 
@@ -39,3 +40,8 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 指定中间区域码为 8721 然后生成号码
 > * Restore.Point....: 700000/700000 (100.00%)
 > * Candidates.#2....: 19587215353 -> 19987219992
+
+**6.如何生成—张XX-的汉语拼音**
+###
+* ↪ python3 ~/Downloads/GitHub/CrackDict/CusList.py -c1 zhang,Zhang -l 1yy
+`解析 -c1 Zhang,zhang 设定姓名拼音，之后用yy补充两个汉字拼音，在-l中 1代表自定义数据段 -c1 y为内置数据列表，密码总数为2*388*388 = 1,400,000`
