@@ -3,7 +3,8 @@ Welcome to the CrackDict wiki!
 **1.什么是 CrackDict**
 ### 
 CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
-@lifelse -> 不会开枪的特工 lifelse$outlook^com -_*||
+
+###### @lifelse -> 不会开枪的特工 lifelse$outlook^com -_*||
 
 **2.软件如何运行**
 ### 
@@ -30,7 +31,7 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 * -psmin 最小密码位数 默认为8
 * -addz 主要针对内建表M,D 默认为1.2.3.4..10.11.12. 加入-addz 之后变更为01.02.03.04...10.11.12
 
-#####`注意 -l 中允许的数值为 1.2.3.4及内建数据表的名称,M.D.d.S.s.P.p.y.f,-c1-4 只允许两种数据类型, 例如 123456 及 abc,dsa,qwe.-c1 123456 将’123456‘识别为列表，python list('123456'), -c1 abc,dsa,qwe 则相当于 python list('abc','dsa','qwe')`
+##### `注意 -l 中允许的数值为 1.2.3.4及内建数据表的名称,M.D.d.S.s.P.p.y.f,-c1-4 只允许两种数据类型, 例如 123456 及 abc,dsa,qwe.-c1 123456 将’123456‘识别为列表，python list('123456'), -c1 abc,dsa,qwe 则相当于 python list('abc','dsa','qwe')`
 
 **5.如何生成+86手机号码**
 ### 
