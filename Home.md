@@ -18,7 +18,7 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 * s = q,w,e,r,t,y,u,i,o,p,a,s,d,f,g,h,j,k,l,z,x,c,v,b,n,m # 26个键盘字母
 * S = s 的大写形式
 * f = `,~,!,@,#,$,%,^,&,*,(,),_,-,+,=,[,],{,},\,|,;,:,,,<,.,>,/,?,空格
-* p = b,p,m,f,d,t,n,l,g,k,h,j,q,x,r,z,c,s,zh,ch,sh # 汉语拼音中的声母
+* p = b,p,m,f,d,t,n,l,g,k,h,j,q,x,r,z,c,s # 汉语拼音中的声母
 * P = p 的大写形式
 * y = 388个汉语发音 例如 zhanghaoran|张浩然
 
