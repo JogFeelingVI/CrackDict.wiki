@@ -6,7 +6,7 @@ CrackDict旨在解决hashcat在猜解中文wifi密码时遇到的各种问题
 
 ###### @lifelse -> 不会开枪的特工 lifelse$outlook^com -_*||
 
-**2.如何安装
+2.如何安装
 ### 可以选择安装，也可以不安装直接使用,
 ```
 chmod +x ./cdlis.command
