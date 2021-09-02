@@ -32,19 +32,26 @@ ln -s ./cdlis.command /usr/local/bin/cdlis
 
 **5.运行参数** 
 
-* -c  自定义数据段
-* -p 密码生成规则 -c1-4 对应1，2，3，4
+* -c  自定义数据段 -c zhang Zhang Zhao zhao
+* -p 密码生成规则 -p [...]TMDdSspPfhc
 * -o 密码输出文件 默认为./cuslist.lst
 
 ##### `注意 -p 中允许的数值为 c.M.D.d.S.s.P.p.h.f,-c xxx yyy cc. 结果为 ['xxx', 'yyy', 'zzz']. -p cddddddd xxx12345 yyy23456 zzz34567
 
 **6.如何生成+86手机号码**
 ### 
-* `↪ cdlis -c 1 -p [1][34567]ddddddddd`
-##### 解析 -c 1 +86 手机第一位数字都是 1，第二位数字 3-9，第三位数字为0-9 所以是d 后面八位等同，其中前四位为区域码，后面四位为随机数字  [1]  [34567] 列表 13，14，15....
+* `↪ cdlis -p [1][3456789]ddddddddd`
+##### 解析 +86 手机第一位数字都是 1，第二位数字 3-9，第三位数字为0-9 所以是d 后面八位等同，其中前四位为区域码，后面四位为随机数字  [1]  [34567] 列表 13，14，15.... [...]内的字符将被解析为列表
 
 **7.如何生成—张XX-的汉语拼音**
 
-* `↪ cdlis -c zhang,Zhang -p chh` zhangbaobao, Zhangbaobao
+* `↪ cdlis -c zhang Zhang -p c[0][90]ddddd` Zhang0093216 -> Zhang0099999
+* ↪ hashcat -m 2500 -a0 capture.hccapx Zhang091231.lst --session zhao -o ./passdw
 
 ##### `解析 -c Zhang zhang 设定姓名拼音，之后用hh补充两个汉字拼音，在-p中 c代表自定义数据段 -c h为内置数据列表，密码总数为2*388*388 = 1,400,000`
+
+**8.如何生成 中文手写字母的密码**
+
+* ·cdlis -p [zZ]ssddddd· zqq00000-Zmm99999 合计135,200,000组密码
+*
+##### 解析 [zZ]汉字张、郑等汉字首字母,ss 英语26个字母的小写形式，d为数字
