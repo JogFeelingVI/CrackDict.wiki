@@ -2,6 +2,8 @@ Welcome to the CrackDict wiki!
 ------- 
 **1.什么是 CrackDict**
 
+  > ![command](https://github.com/JogFeelingVI/CrackDict/raw/master/images/cdliscommand.png)
+  > *hashcat dictionary generation tool,For MacOs and Linux*
   > `CrackDict`旨在解决`hashcat`在猜解中文`WIFI`密码时遇到的各种问题
   > @`lifelse` -> 不会开枪的特工 `lifelse$outlook^com` -_*||
 
